@@ -19,3 +19,5 @@ Quiero hacer fesh
 5
 
 Aun no puedo
+
+No quise hacer el fetch.
