@@ -23,4 +23,4 @@ Aun no puedo
 No quise hacer el fetch.
 
 yA PUEDO hacer fetch.
-es lo mismo que el conflicto.
+es lo mismo que el conflicto
