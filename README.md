@@ -24,3 +24,4 @@ No quise hacer el fetch.
 
 yA PUEDO hacer fetch.
 es lo mismo que el conflicto.
+Se hace cuando un commit desde el local quiere irse a la nube, sin aceptar un cambio previo de la nube.
